@@ -3,6 +3,7 @@ Elizabeth’s and Brynns Lab 8 Report
 # Laboratory Report for Lab 8 of BAE305 Spring 2024
 # Lab 8 – App Development
 * By: Brynn Cooper and Elizabeth Frericks
+* Date Submitted: April 2nd, 2025
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
