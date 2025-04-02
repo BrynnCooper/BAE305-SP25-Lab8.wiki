@@ -294,11 +294,11 @@ void parseData() {      // split the data into its parts
 **Part 2 – Develop the App**
 
 3. We then opened the App Inventor 2 Website and created a new project. We then made sure we were in the Designer environment. Beneath the user interface section we added:
-*A Serial component from the Connectivity section
-*A Clock component from the Sensors section
-*A Start Button
-*4 Movement Buttons: Forward, Backward, Right, Left
-*A Slider to control speed
+* A Serial component from the Connectivity section
+* A Clock component from the Sensors section
+* A Start Button
+* 4 Movement Buttons: Forward, Backward, Right, Left
+* A Slider to control speed
 
 4. 
 
@@ -307,7 +307,8 @@ void parseData() {      // split the data into its parts
 
 
 # Test Equipment
-1.A Computer running Arduino IDE and Chrome Browser
+
+1. A Computer running Arduino IDE and Chrome Browser
 2. A smartphone running an Android OS with the MIT AI2 Companion app installed
 
 
