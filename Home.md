@@ -21,8 +21,6 @@ The goal of this lab is to learn how to create an app for mobile devices by maki
 8. Binder Clip
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
 **Part 1-Assemble and test your robot**
 
@@ -293,6 +291,16 @@ void parseData() {      // split the data into its parts
 
 }
 ```
+**Part 2 – Develop the App**
+
+3. We then opened the App Inventor 2 Website and created a new project. We then made sure we were in the Designer environment. Beneath the user interface section we added:
+-A Serial component from the Connectivity section
+-A Clock component from the Sensors section
+-A Start Button
+-4 Movement Buttons: Forward, Backward, Right, Left
+-A Slider to control speed
+
+4. 
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -326,16 +334,18 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+**Part 1-Assemble and test your robot**
+
+**1. In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?**
+
+The minimum speed that will move the complete car is 38. The minimum speed to move the car is not 0 because the wheels have static friction and inertia placed on them. The speed 38 is the minimum speed that the torque from the motor overcomes this friction to move. 
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
 In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
 We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
