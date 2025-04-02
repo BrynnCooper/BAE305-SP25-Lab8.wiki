@@ -28,7 +28,7 @@ The goal of this lab is to learn how to create an app for mobile devices by maki
 
 ![IMG_1154](https://github.com/user-attachments/assets/7d102606-e43b-4593-9b01-e41fe8f48641)
 
-_Figure 1: Assembled Robot Car_
+_Figure 0: Assembled Robot Car_
 
 2. We then used code given by Carlos Jarro to verify that the robot could move all directions based on a command given in the serial port. The original code is below:
 
@@ -300,9 +300,11 @@ void parseData() {      // split the data into its parts
 * 4 Movement Buttons: Forward, Backward, Right, Left
 * A Slider to control speed
 
-4. 
+4. We then switched to the Bloks environment and added the blocks seen in Figure 1 below, provided by the Lab 8 Manual. 
 
+![image](https://github.com/user-attachments/assets/279410cd-27bb-4044-9898-f21daecf9f2b)
 
+_Figure 1: App Inventor blocks needed to control the serial communications _
 
 
 
