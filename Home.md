@@ -294,19 +294,22 @@ void parseData() {      // split the data into its parts
 **Part 2 – Develop the App**
 
 3. We then opened the App Inventor 2 Website and created a new project. We then made sure we were in the Designer environment. Beneath the user interface section we added:
--A Serial component from the Connectivity section
--A Clock component from the Sensors section
--A Start Button
--4 Movement Buttons: Forward, Backward, Right, Left
--A Slider to control speed
+*A Serial component from the Connectivity section
+*A Clock component from the Sensors section
+*A Start Button
+*4 Movement Buttons: Forward, Backward, Right, Left
+*A Slider to control speed
 
 4. 
 
+
+
+
+
 # Test Equipment
-1. Fluke 87 V DMM
-2. Oscilloscope Tektronix TS2012
-3. Function Generator
-4. Power Supply
+1.A Computer running Arduino IDE and Chrome Browser
+2. A smartphone running an Android OS with the MIT AI2 Companion app installed
+
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
@@ -315,23 +318,13 @@ This section deals with the method for obtaining your results. Make sure to be c
 
 
 # Test Results
+
 The results obtained for step 1.1 of this lab are shown in the table below.
 
-**Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
-|----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
-   
-2. The results obtained for step 1.2 of this lab are shown in the table below.
 
-**Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
-|----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
 
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+
+
 
 # Discussion
 
@@ -341,11 +334,10 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 
 The minimum speed that will move the complete car is 38. The minimum speed to move the car is not 0 because the wheels have static friction and inertia placed on them. The speed 38 is the minimum speed that the torque from the motor overcomes this friction to move. 
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+One design decision that had an impact on the results was adding a slider to control the speed of the Robot Car. Although other groups used buttons to control both movement and speed, we believed it would be more convenient for the user to use a slider to control it. To do this, we added the blocks ******
 
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+Another design decision that our group did not initially think of was how to stop the Robot Car. This is arguably the most important part of the App. In case anything goes wrong, the user needs to be able to stop the vehicle. Knowing this, we created a stop button. Also, user usability is important to keep in mind. We made all our text, buttons, and slider bigger with clear names so the user could easily navigate the car controls.
 
 # Conclusion
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In summary, we learned how to create blocks in App Inventor 2 related to the code to create a remote control and, therefore, run a RedBoard Robot Car. We also learned how to add components to the app screen to create a Bluetooth connection. We believed that App Inventor 2 was a very learnable platform that we could use in the future to control various projects.
