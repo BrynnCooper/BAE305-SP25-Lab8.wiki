@@ -304,7 +304,7 @@ void parseData() {      // split the data into its parts
 
 ![image](https://github.com/user-attachments/assets/279410cd-27bb-4044-9898-f21daecf9f2b)
 
-_Figure 1: App Inventor blocks needed to control the serial communications _
+_Figure 1: App Inventor blocks needed to control the serial communications_
 
 
 
