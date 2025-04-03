@@ -310,6 +310,8 @@ _Figure 1: App Inventor blocks needed to control the serial communications_
 
 ![image](https://github.com/user-attachments/assets/2946d982-0140-4cf8-bae3-a859185b54c6)
 
+_Figure 2: Blocks Created for Robot Movement_
+
 6. Once we had built all of our blocks, we built our app by selecting Build>Android App (.apk) and used the QR code to install it on Dr. Jarro's phone to test it. It was important to ensure that Dr. Jarro's phone and the laptop we used were connected to the same wifi network. 
 
 **Part 3 - Wireless Remote**
@@ -318,15 +320,25 @@ _Figure 1: App Inventor blocks needed to control the serial communications_
 
 ![image](https://github.com/user-attachments/assets/9f821b66-8726-4a92-a115-7337d25b1347)
 
+_Figure 3: Circuit Given For Wireless Remote_
+
 8. For the next few steps of this lab, we were asked to add lines of code to our robot sketch to setup the robot for the bluetooth connection. These lines of code were shown below. However, this code was already included in Dr. Jarro's original code, so we just ensured that it was the same as the code in the figures. 
 
 ![image](https://github.com/user-attachments/assets/0e667e39-7f68-4c76-aaec-d50117d95f13)
 
+_Figure 4: Given Code For Serial Connection_
+
 ![image](https://github.com/user-attachments/assets/d16e5354-cf8c-4c53-828d-69bc1cfdb728)
+
+_Figure 5: Given Code For Serial Connection_
 
 ![image](https://github.com/user-attachments/assets/ea1f112b-d1b2-46ff-af52-4bc91375700f)
 
+_Figure 6: Given Code For Serial Connection_
+
 ![image](https://github.com/user-attachments/assets/7593b2bf-0bbc-4bd1-86cd-e2f7b6adfc57)
+
+_Figure 7: Given Code For Serial Connection_
 
 9. Next we saved a copy of our previous app and went back to the designer environment on App Inventor 2. From the connectivity section, we added the BluetoothClient object. This allowe dour app to send data through bluetooth. 
 
@@ -342,19 +354,23 @@ _Figure 1: App Inventor blocks needed to control the serial communications_
 
 ![image](https://github.com/user-attachments/assets/d8d72efe-d916-4249-8e35-442f61037d79)
 
+_Figure 8: Blocks for Bluetooth Connection_
+
 15. Finally, we changed our blocks for our buttons to be compatible with the new Bluetooth settings. We replaced the "call serialobject.WriteSerial" block with a "callBluetoothClient.SendText" block. We also initialized a speed variable. Our new blocks for each of our buttons are shown below: 
 
 ![image](https://github.com/user-attachments/assets/39606030-6690-4b79-8196-95776090b735)
 
+_Figure 9: Updated Blocks for Bluetooth Direction_
+
 ![image](https://github.com/user-attachments/assets/ba8295ee-ea03-4606-bdd7-b06c70ff8131)
 
+_Figure 10: Updated Blocks for Bluetooth Direction_
 
 # Test Equipment
 
 1. A Computer running Arduino IDE and Chrome Browser
 2. A smartphone running an Android OS with the MIT AI2 Companion app installed
 3. Arduino Cable
-
 
 # Test Procedures
 
