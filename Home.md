@@ -300,7 +300,7 @@ void parseData() {      // split the data into its parts
 * 4 Movement Buttons: Forward, Backward, Right, Left
 * A Slider to control speed
 
-4. We then switched to the Bloks environment and added the blocks seen in Figure 1 below, provided by the Lab 8 Manual. We used the block "call serialObject.WriteSerial.data" and a "text" block to send commands to the RedBoard. 
+4. We then switched to the Blocks environment and added the blocks seen in Figure 1 below, provided by the Lab 8 Manual. We used the block "call serialObject.WriteSerial.data" and a "text" block to send commands to the RedBoard. 
 
 ![image](https://github.com/user-attachments/assets/279410cd-27bb-4044-9898-f21daecf9f2b)
 
