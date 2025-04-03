@@ -300,34 +300,75 @@ void parseData() {      // split the data into its parts
 * 4 Movement Buttons: Forward, Backward, Right, Left
 * A Slider to control speed
 
-4. We then switched to the Bloks environment and added the blocks seen in Figure 1 below, provided by the Lab 8 Manual. 
+4. We then switched to the Bloks environment and added the blocks seen in Figure 1 below, provided by the Lab 8 Manual. We used the block "call serialObject.WriteSerial.data" and a "text" block to send commands to the RedBoard. 
 
 ![image](https://github.com/user-attachments/assets/279410cd-27bb-4044-9898-f21daecf9f2b)
 
 _Figure 1: App Inventor blocks needed to control the serial communications_
 
+5. Next, we created our own blocks so the user could use the app to make the car move forwards, backwards, left, and right at a specific speed. The blocks we created for the car to move backward, left, right, and to stop are shown below: 
+
+![image](https://github.com/user-attachments/assets/2946d982-0140-4cf8-bae3-a859185b54c6)
+
+6. Once we had built all of our blocks, we built our app by selecting Build>Android App (.apk) and used the QR code to install it on Dr. Jarro's phone to test it. It was important to ensure that Dr. Jarro's phone and the laptop we used were connected to the same wifi network. 
+
+**Part 3 - Wireless Remote**
+
+7. For our next task, we wired the HC-05 module onto an unused area of our breadboard as shown in the figure below. Pins 2 and 3 were used for Rx and Tx, and a 1k-2k ohm voltage divider was used. 
+
+![image](https://github.com/user-attachments/assets/9f821b66-8726-4a92-a115-7337d25b1347)
+
+8. For the next few steps of this lab, we were asked to add lines of code to our robot sketch to setup the robot for the bluetooth connection. These lines of code were shown below. However, this code was already included in Dr. Jarro's original code, so we just ensured that it was the same as the code in the figures. 
+
+![image](https://github.com/user-attachments/assets/0e667e39-7f68-4c76-aaec-d50117d95f13)
+
+![image](https://github.com/user-attachments/assets/d16e5354-cf8c-4c53-828d-69bc1cfdb728)
+
+![image](https://github.com/user-attachments/assets/ea1f112b-d1b2-46ff-af52-4bc91375700f)
+
+![image](https://github.com/user-attachments/assets/7593b2bf-0bbc-4bd1-86cd-e2f7b6adfc57)
+
+9. Next we saved a copy of our previous app and went back to the designer environment on App Inventor 2. From the connectivity section, we added the BluetoothClient object. This allowe dour app to send data through bluetooth. 
+
+10. Next, we added a list picker object from the User Interface section to let us select the bluetooth-paired device that we need to send data to. 
+
+11. Next, we added a Label object from the User Interface section to show the status of the bluetooth connection. 
+
+12. Then, we downloaded the GetApiLevel file from Dr. Jarro's GitHub account and imported it as an extension in the extension section. 
+
+13. We added a TinyDB object from the storage section. 
+
+14. Next, we added the blocks that are shown in the figure below to our app. 
+
+![image](https://github.com/user-attachments/assets/d8d72efe-d916-4249-8e35-442f61037d79)
+
+15. Finally, we changed our blocks for our buttons to be compatible with the new Bluetooth settings. We replaced the "call serialobject.WriteSerial" block with a "callBluetoothClient.SendText" block. We also initialized a speed variable. Our new blocks for each of our buttons are shown below: 
+
+![image](https://github.com/user-attachments/assets/39606030-6690-4b79-8196-95776090b735)
+
+![image](https://github.com/user-attachments/assets/ba8295ee-ea03-4606-bdd7-b06c70ff8131)
 
 
 # Test Equipment
 
 1. A Computer running Arduino IDE and Chrome Browser
 2. A smartphone running an Android OS with the MIT AI2 Companion app installed
+3. Arduino Cable
 
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
 
+1. To test our app, we built the app using the commands Build>Android App (.apk). 
+
+2. A QR code popped up, and Dr. Jarro scanned it with his phone and connected his phone to the redboard using the arduino cable. 
+
+3. Dr. Jarro tested each of our buttons to ensure that the robot was following the commands on the app. 
+
+4. These steps were repeated to test both Part 2 and Part 3, but part 3 didn't need to be connected with a wire because it involved a bluetooth connection. 
 
 # Test Results
 
-The results obtained for step 1.1 of this lab are shown in the table below.
-
-
-
-
-
+Our app worked for both parts 2 and 3 of this lab. Each of the buttons successfully moved the robot as they were programmed to. When we first tested our app from part 2 of this lab, we didn't have a way to stop the robot because we forgot to add a stop button. After Dr. Jarro gave us this feedback, we added a stop button, setting the speed to 0. When we originally tested part 3 of this lab, our buttons were too small, so we adjusted our button sizes to make the app easier to use. 
 
 # Discussion
 
@@ -337,7 +378,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 
 The minimum speed that will move the complete car is 38. The minimum speed to move the car is not 0 because the wheels have static friction and inertia placed on them. The speed 38 is the minimum speed that the torque from the motor overcomes this friction to move. 
 
-One design decision that had an impact on the results was adding a slider to control the speed of the Robot Car. Although other groups used buttons to control both movement and speed, we believed it would be more convenient for the user to use a slider to control it. To do this, we added the blocks ******
+One design decision that had an impact on the results was adding a slider to control the speed of the Robot Car. Although other groups used buttons to control both movement and speed, we believed it would be more convenient for the user to use a slider to control it. To do this, we added the speed>thumb position block. 
 
 Another design decision that our group did not initially think of was how to stop the Robot Car. This is arguably the most important part of the App. In case anything goes wrong, the user needs to be able to stop the vehicle. Knowing this, we created a stop button. Also, user usability is important to keep in mind. We made all our text, buttons, and slider bigger with clear names so the user could easily navigate the car controls.
 
